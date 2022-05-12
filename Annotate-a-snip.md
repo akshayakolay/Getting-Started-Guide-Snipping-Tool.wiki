@@ -7,7 +7,7 @@ Make sure that you are working on Windows 8.
 
 ## Steps
 1. Follow the Take a Snip steps.
-2. Select highlighter icon, pen icon add annotation, and eraser icon to remove it.
+2. Select highlighter icon, pen icon to add annotation, and eraser icon to remove it.
 
 ## Result
 You can view the annotated snip on the Snipping Tool window.
