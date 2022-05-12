@@ -6,7 +6,7 @@ You can annotate a snip by selecting a **Highlighter**, or **Pen**. You can remo
 Make sure that you are working on Windows 8.
 
 ## Steps
-1. Follow the Take a Snip steps.
+1. Follow the [Take a Snip] (https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Take-a-snip#steps) steps.
 2. Select highlighter icon, pen icon to add annotation, and eraser icon to remove it.
 
 ## Result
