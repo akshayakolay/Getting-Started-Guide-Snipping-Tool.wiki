@@ -1,11 +1,13 @@
 ## Summary
-This section provides you with instructions and Keyboard Shortcuts to capture a snip using four different modes. 
+This section provides you with instructions and keyboard shortcuts to capture a snip. 
 
-## Prerequisites
+There are four modes to capture a screenshot. 
+
+## Prerequisite
 Make sure that you are working on Windows 8.
 
 ## Four modes of Snip capture
-**Free-form Snip:** Make a free-form shape around the object (icon, image, button, dialog box etc).
+**Free-form Snip:** Make a free-hand shape around the object (icon, image, button, dialog box etc).
 
 **Rectangular Snip:** Press and drag the cursor around the object to capture a rectangular snip.
 
