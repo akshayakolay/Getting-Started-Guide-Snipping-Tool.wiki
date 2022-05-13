@@ -7,5 +7,5 @@ This wiki project is just for demonstration purposes. The document covers the fe
 
  
 
-[Send a mail](mailto:akshaya.kolay@gmail.com) for queries
+Send a mail to akshaya.kolay@gmail.com for queries
 
