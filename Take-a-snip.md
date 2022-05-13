@@ -21,6 +21,8 @@ Make sure that you are working on Windows 8.
 
 ## Result
 You have captured the object and is visible on the Snipping Tool window. 
+Add image
+
 
 
  
