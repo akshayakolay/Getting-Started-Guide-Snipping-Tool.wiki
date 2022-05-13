@@ -12,5 +12,5 @@ ii. Set Up a profile(s) on Microsoft Outlook from Control Panel > mailing option
 2. Enter the sender's email ID in the **To** field > click send.
 
 ## Result
-You have shared the snip via email.
+You can check the mail in the "Sent" folder.
 
