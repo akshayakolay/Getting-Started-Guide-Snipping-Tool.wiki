@@ -3,4 +3,6 @@ The document provides step-by-step instructions for creating, editing and sharin
 
 **Disclaimer: This guide covers the features of Windows 8.1 and is solely for demonstration purposes.**
 
+## Table Of content
+
 © 2022 GitHub, Inc.
