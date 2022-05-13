@@ -7,7 +7,8 @@ This section provides you with instructions to send a snip. Use this feature to 
 
 ## Steps
 1. Click mail icon > select the mailing options.
-2. Enter the sender's email ID, click send.
+2. Choose to send the snip as part of the email or as an attachment.
+2. Enter the sender's email ID in the **To** field > click send.
 
 ## Result
 You have shared the snip via email.
