@@ -6,7 +6,7 @@
 
 4. [Take a snip](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Take-a-snip)
 
-5. [Annotate s snip](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Annotate-a-snip)
+5. [Annotate a snip](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Annotate-a-snip)
 
 6. [Copy a snip](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Copy-a-snip)
 
