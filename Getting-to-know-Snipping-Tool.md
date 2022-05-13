@@ -6,8 +6,6 @@ With Snipping Tool, you can capture anything on the screen, edit and send it eas
 This wiki project is just for demonstration purposes. The document covers the features of the Snipping Tool on Windows 8.
 
  
-<footer>
-<p style="float:left; width: 20%;">
+
 [Send a mail](mailto:akshaya.kolay@gmail.com) for queries
-</p>
-</footer>
+
