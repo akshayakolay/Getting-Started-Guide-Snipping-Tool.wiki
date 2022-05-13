@@ -13,6 +13,4 @@
 7. [Save a snip](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Save-a-Snip)
 
 8. [Send a snip](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Send-a-snip)
-***
 
-***
