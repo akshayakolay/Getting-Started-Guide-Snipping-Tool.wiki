@@ -4,7 +4,7 @@ This section provides you with instructions to send a snip. Use this feature to 
 ## Prerequisites
 i. Make sure that you are working on Windows 8.
 
-ii. Set Up a profile(s) on Microsoft Outlook from Control Panel (Mailing option) to send the snip.
+ii. Set Up a profile(s) on Microsoft Outlook from Control Panel > mailing option to send the snip.
 
 ## Steps
 1. Click mail icon > select the mailing options.
