@@ -23,7 +23,8 @@ Make sure that you are working on Windows 8.
 You have captured the object and is visible on the Snipping Tool window. 
 Add image
 
-
+## Learn More
+You might also like [annotate to a snip](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Annotate-a-snip)
 
  
 
