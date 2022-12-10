@@ -16,6 +16,10 @@ Make sure that you are working on Windows 8.
 
 ## Steps
 1. Click New (**Ctrl+N**), and select the mode to take a snip.
+
+![](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/blob/main/Mode%20Selection.png)
+
+
 2. If you select,
 
    a. **Free-form Snip**: Make a free-hand shape around the object (icon, image, button, dialog box etc).
@@ -26,13 +30,16 @@ Make sure that you are working on Windows 8.
 
    d. **Full-screen Snip:** Capture the whole screen at once. 
 
+![](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/blob/main/Snip%20result.png)
+
 
 
 
 
 ## Result
 You have captured the object and is visible on the Snipping Tool window. 
-Add image
+
+
 
 ## Learn More
 You might also like [annotate a snip](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Annotate-a-snip)
