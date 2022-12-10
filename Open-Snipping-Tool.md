@@ -7,7 +7,7 @@ Make sure that you are working on Windows 8.
 ## Steps
 1. Select the windows icon.
 2. Type "Snipping Tool" in the search box.
-3. Select the application from the list of programs.
+3. Click on "Snipping Tool" to open it.
 
 **There is no keyboard shortcut to open the Snipping Tool in Windows 8**
 
