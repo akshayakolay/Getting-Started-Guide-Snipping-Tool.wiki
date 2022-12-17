@@ -9,12 +9,12 @@ i. Make sure that you are working on Windows 8.
 ii. [Capture a snip](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Take-a-snip) before adding annotation. 
 
 ## Steps
-1. Select the Pen icon ![](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/blob/main/Pen.png)
+1. Select the **Pen** icon ![](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/blob/main/Pen.png)
 , and choose the colour from the dropdown. 
-2. Choose a highlighter icon
+2. Choose a **Highlighter** icon
 ![](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/blob/main/highlighter.png)
 , if desired. Click and drag the cursor to use the pen and highlighter.
-3. Select the Eraser icon 
+3. Select the **Eraser** icon 
 ![](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/blob/main/Eraser.png)
  to remove the annotation. 
 
