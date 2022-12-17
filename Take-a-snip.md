@@ -15,7 +15,7 @@ iv.  **Full-screen Snip**
 Make sure that you are working on Windows 8.
 
 ## Steps
-1. Click **New** icon (**Ctrl+N**), and select the mode to take a snip.
+1. Click **New** (**Ctrl+N**), and select the mode to take a snip.
 
 ![](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/blob/main/Mode%20Selection.png)
 
