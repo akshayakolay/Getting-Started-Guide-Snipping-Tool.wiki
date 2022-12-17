@@ -10,7 +10,7 @@ Make sure that you are working on Windows 8.
 
 ![](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/blob/main/Snipping%20Tool%20search.png)
 
-3. Click on "Snipping Tool" to open it.
+3. Click on **Snipping Tool** to open it.
 
 ![](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/blob/main/Snipping%20Tool.png)
 
